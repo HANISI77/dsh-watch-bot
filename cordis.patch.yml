@@ -1,0 +1,9 @@
+- insert:
+    - id: watch-bot
+      name: '@hanisi77/dsh-watch-bot'
+      config:
+        scheduleId: ''
+        intervalSeconds: 5
+        contactName: ''
+        dataDir: ''
+        autoSetup: true
