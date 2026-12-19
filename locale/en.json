@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WeChat watchdog",
+    "description": "Watches the WeChat chat list locally with Windows Task Scheduler and OCR, and nudges a DSH scheduled task when it changes."
+  }
+}
