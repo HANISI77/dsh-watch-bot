@@ -1,0 +1,10 @@
+node_modules/
+*.log
+*.png
+wechat-state.txt
+wechat-text-state.txt
+wechat-self-send.txt
+wechat-latest.txt
+wake-request.json
+*-state.json
+xianyu-latest.txt
