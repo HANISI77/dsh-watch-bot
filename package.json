@@ -1,0 +1,38 @@
+{
+  "name": "@hanisi77/dsh-watch-bot",
+  "version": "0.1.0",
+  "description": "Local WeChat watchdog for DeepSeek Harness. Uses Windows Task Scheduler and OCR to nudge a DSH scheduled task when the chat list changes.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "wechat",
+    "watchdog",
+    "windows"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HANISI77/dsh-watch-bot.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "watcher.mjs",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
